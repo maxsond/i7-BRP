@@ -1,0 +1,6 @@
+.claude/
+book/
+*.pdf
+Tests/
+compile.bat
+story.ni
